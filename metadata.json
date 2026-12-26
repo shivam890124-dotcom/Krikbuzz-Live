@@ -1,0 +1,6 @@
+{
+  "name": "KRIKBUZZ LIVE",
+  "description": "Every Ball. Every Moment. Live. Real-time full-stack cricket broadcasting platform with WebSocket replay, PostgreSQL persistence, next-over predictions, moderated fan chat, and grounded Gemini AI commentary.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
